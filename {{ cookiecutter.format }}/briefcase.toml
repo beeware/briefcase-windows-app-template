@@ -38,45 +38,45 @@ extras_path = "extras"
 }.get(cookiecutter.python_version|py_tag, "") }}
 {% endif -%}
 
-stub_binary_revision = "16"
+stub_binary_revision = "17"
 {% if cookiecutter.host_arch == "AMD64" -%}
     {% if cookiecutter.console_app -%}
 {{ {
-    "3.11": 'stub_binary_hash = "sha256:9f7c227867a7ae883f129d8e68f7896f0ef06a45528e085fac9855fc54417368"',
-    "3.12": 'stub_binary_hash = "sha256:782f99d2b8ef5fb76461275371f61a5cff03b9c3809395e7590c861d0982cb59"',
-    "3.13": 'stub_binary_hash = "sha256:8728d801c1784664cdb73a138acbdc12b6278e5c1eb8250362533073ed55133e"',
-    "3.14": 'stub_binary_hash = "sha256:af3c67efef2ae0182ac7e0d10cf3be4e82f4242d015f4fb6a7e20c13d5bace22"',
-    "3.15": 'stub_binary_hash = "sha256:821a7a05e77601549d068cf93357befc7485a0fa384b48baf6c46fe3fa95327e"',
-    "3.16": 'stub_binary_hash = "sha256:08b27fb0c21ca5c0e5b5165e8c996900061871753ff87978318b5f8a7dc2ed6a"',
+    "3.11": 'stub_binary_hash = "sha256:e923a280587100752f36bd0986858242e91e40d1d8b847f1ef0efb86541a6ca0"',
+    "3.12": 'stub_binary_hash = "sha256:243733f24118e47532084b1d046198b2d8df78d73681688e4d7902f8da989f7d"',
+    "3.13": 'stub_binary_hash = "sha256:9aa660b3165b6ef759b0e859858a7feaa7058bbb67d02a7e18f17e4419110a0f"',
+    "3.14": 'stub_binary_hash = "sha256:7cf1c8167aa777cc18585708968a2e6e03441ca69f39589dfd855524ad157354"',
+    "3.15": 'stub_binary_hash = "sha256:7926e447d5d25462754d803d96b41400f0e9147d542161e6e56e36b191bcbe95"',
+    "3.16": 'stub_binary_hash = "sha256:1a5a084dcc2582c8cba84b722e9193d166d53af7683c9aa52d58c0db4c07e1a7"',
 }.get(cookiecutter.python_version|py_tag, "") }}
     {% else -%}
 {{ {
-    "3.11": 'stub_binary_hash = "sha256:5670d7a16bb1a063233d6ace67f5641b0007780d171ae5ba742cd68b8e37f0af"',
-    "3.12": 'stub_binary_hash = "sha256:3776b2f6a4320cee0b93978734b2bff0ec08fcb5810876035c0eb439b8cd48a5"',
-    "3.13": 'stub_binary_hash = "sha256:08ee221dda0c7ac376262586b00d4b432d46dbf97d38aa99bbed97e10fd52562"',
-    "3.14": 'stub_binary_hash = "sha256:a69b9837f189bcbb521ba142ee1b15b2de3d23184650614a24cdfec3759cbf01"',
-    "3.15": 'stub_binary_hash = "sha256:6c8f5f7e443b06d7fc109d7cdde22965ebd7f5e7656da2f099c287f620d66a32"',
-    "3.16": 'stub_binary_hash = "sha256:727ad74f057d481e26f60d400d0784a485e3fb66f2b020c203731dac6c810ab4"',
+    "3.11": 'stub_binary_hash = "sha256:0cbcf4b281757bd30bec85b48b13e4875f862cdf46b807ae5d02265c63a887d6"',
+    "3.12": 'stub_binary_hash = "sha256:470c12b6452f4223c4165224efbdf121f5816cbc6cbc363964e3e1461d182fba"',
+    "3.13": 'stub_binary_hash = "sha256:57e98e86a0fab36b33488288eff6bbb517d4fc814531465abc01094fb191c7a1"',
+    "3.14": 'stub_binary_hash = "sha256:ff4252f8f49782f4a0cc089a6156246787480a4e65752c87861858cf265dd403"',
+    "3.15": 'stub_binary_hash = "sha256:25c6a3e8c0a37543558ee8adc53fa16f999205214dcad9151b26ad48757c7952"',
+    "3.16": 'stub_binary_hash = "sha256:f1433e17002aba484a8237ed07eff222f34bf26d455e6225142c42fd99b7be4b"',
 }.get(cookiecutter.python_version|py_tag, "") }}
     {% endif -%}
 {% else -%}
     {% if cookiecutter.console_app -%}
 {{ {
-    "3.11": 'stub_binary_hash = "sha256:ea3a1f6e30ce708af9f011460bdf6620a93d235eb8c32559234abdd2f667777b"',
-    "3.12": 'stub_binary_hash = "sha256:6f49fe62f49009475e270eb9dd1e7f85bfed1100a4cb05b897bd4c8ae40a4b36"',
-    "3.13": 'stub_binary_hash = "sha256:d38fcb30f285d221adefe77f494adeb7e81fea350ff9f365880271de2432faa0"',
-    "3.14": 'stub_binary_hash = "sha256:695cf28fe2d05d8da0ec4606c01ca9e63704f7379121fbceafcb95108cfe0628"',
-    "3.15": 'stub_binary_hash = "sha256:1683a51f4f62d589513998a0b00fa78d41978de8e752ed6adce76853fb4f038c"',
-    "3.16": 'stub_binary_hash = "sha256:26a85557735d8ae6a295f8192889de87a734bae35f0b4314d1c2361fe9c0409e"',
+    "3.11": 'stub_binary_hash = "sha256:b217fd8ce6cd44a255a0a802d477778cd7deed30d9c30c04c3d8c2daba3e82fc"',
+    "3.12": 'stub_binary_hash = "sha256:f4bf1e366e4f112936e13ad90e4cdcd17709b1418980ebb6b6386f7b8e96cd19"',
+    "3.13": 'stub_binary_hash = "sha256:a92fa14deeb1de17733b7791580af1fc8a4d633722838f13c422c43c78ea07e8"',
+    "3.14": 'stub_binary_hash = "sha256:d2f88768cd2edbd037379e33232c5f30b96ea53594bbb2dcb78d2bcb07ba2912"',
+    "3.15": 'stub_binary_hash = "sha256:881707e3fa5bbcb386fae4921d2b13e70855e096528bbb547fb1dfb001185015"',
+    "3.16": 'stub_binary_hash = "sha256:f3be1541df72ca45cc3f57a6d2f8fa9d97196402b0233cb9d6fe712b98fb2628"',
 }.get(cookiecutter.python_version|py_tag, "") }}
     {% else -%}
 {{ {
-    "3.11": 'stub_binary_hash = "sha256:aa414e467acad97fb11b83c4195a296c58ed5ee13fe48ac932f5e1881038df7a"',
-    "3.12": 'stub_binary_hash = "sha256:cbdea2e8fe206aa8566551bf49625ac5209845b343272f25a721b6a8d800d300"',
-    "3.13": 'stub_binary_hash = "sha256:9248dc5c1873ba69b13b52ee2b9671ac2346e1255570bd5a8aa0fb9eb0cd5eda"',
-    "3.14": 'stub_binary_hash = "sha256:9c2f79d6979357d537c5e6c04b21502ce57972c56fff6d7ac49e4dc3b182b5ce"',
-    "3.15": 'stub_binary_hash = "sha256:4fa3443935fd50ceee65ceb93a91c5867939f81c478b33976be5b018f9417550"',
-    "3.16": 'stub_binary_hash = "sha256:121b864e82a79a8d060bc0e7fbcef2f5683b54056cc3fcaa5d8bd668fe226fdf"',
+    "3.11": 'stub_binary_hash = "sha256:528fa174a0a87cda35d627d5956714d8d370687fadcffe734b566484dc6ca78e"',
+    "3.12": 'stub_binary_hash = "sha256:cdc46c9fd11700613ef337b6f3b7938ca67bf95e90bf81138c73adfd0d8cf9d8"',
+    "3.13": 'stub_binary_hash = "sha256:f772af16466b1d2e548ffe99bd1400efd76eb0152755b6ad18a79fa5397123c4"',
+    "3.14": 'stub_binary_hash = "sha256:c47ede347724dc9e9269314e2807be8b567510005186984119837fb7cceeb6cf"',
+    "3.15": 'stub_binary_hash = "sha256:cee0bc2b217d4032ec9d50548ab7a99f5269056ccb338a5108d1e9b85b530dec"',
+    "3.16": 'stub_binary_hash = "sha256:c7a0d6bbdefbf22e5c101d7e09d81911bd005c62934ab69e65bd98b330d17ad2"',
 }.get(cookiecutter.python_version|py_tag, "") }}
     {% endif -%}
 {% endif -%}
