@@ -5,8 +5,11 @@
   "module_name": "{{ cookiecutter.app_name|replace('-', '_') }}",
   "bundle": "com.example",
   "version_triple": "0.0.1",
-  "author": "Example Corporation",
-  "author_email": "contact@example.com",
+  "pep621": {
+    "authors": [
+      {"name": "Jane Developer", "email": "jane@example.com"}
+    ]
+  },
   "url": "http://example.com",
   "description": "Short description of app",
   "console_app": false,

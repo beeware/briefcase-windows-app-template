@@ -1,5 +1,11 @@
 {%- set formal_name = cookiecutter.formal_name|xml_escape %}
-{%- set author = (cookiecutter.author or 'Unknown Developer')|xml_escape %}
+{%- if cookiecutter.pep621.authors -%}
+    {%- set primary_author_name = cookiecutter.pep621.authors[0].get('name', 'Unknown Developer') %}
+    {%- set primary_author_email = cookiecutter.pep621.authors[0].get('email', None) %}
+{%- else -%}
+    {%- set primary_author_name = 'Unknown Developer' %}
+    {%- set primary_author_email = None %}
+{%- endif -%}
 {%- set description = cookiecutter.description | truncate(256, leeway=0) %}
 <Wix xmlns="http://wixtoolset.org/schemas/v4/wxs"
      xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui"
@@ -9,7 +15,7 @@
         UpgradeCode="{{ cookiecutter.guid }}"
         Name="{{ formal_name }}"
         Version="{{ cookiecutter.version_triple }}"
-        Manufacturer="{{ (cookiecutter.author or 'Anonymous')|xml_escape }}"
+        Manufacturer="{{ primary_author_name | xml_escape }}"
         Language="1033"
         Scope="{{ 'perUserOrMachine' if 'User' in cookiecutter.install_scope else 'perMachine' }}">
         <!-- See scope comments below -->
@@ -28,8 +34,8 @@
         {% if cookiecutter.url -%}
         <Property Id="ARPURLINFOABOUT" Value="{{ cookiecutter.url|xml_escape }}" />
         {% endif -%}
-        {% if cookiecutter.author_email -%}
-        <Property Id="ARPCONTACT" Value="{{ cookiecutter.author_email }}" />
+        {% if primary_author_email -%}
+        <Property Id="ARPCONTACT" Value="{{ primary_author_email }}" />
         {% endif -%}
         {% if not cookiecutter.uninstall_options %}
         <Property Id="ARPNOREPAIR" Value="1" />
@@ -69,7 +75,7 @@
         depending on the values of the ALLUSERS and MSIINSTALLPERUSER properties. -->
         <StandardDirectory Id="ProgramFiles64Folder">
             {%- if cookiecutter.use_full_install_path %}
-            <Directory Name="{{ author }}">
+            <Directory Name="{{ primary_author_name|xml_escape }}">
             {%- endif %}
             <Directory Id="INSTALLFOLDER" Name="{{ formal_name }}" />
             {%- if cookiecutter.use_full_install_path %}
@@ -121,7 +127,7 @@
                         Target="[INSTALLFOLDER]{{ cookiecutter.binary_path }}" />
                     <RegistryValue
                         Root="HKMU"
-                        Key="Software\{{ author }}\{{ formal_name }}"
+                        Key="Software\{{ primary_author_name|xml_escape }}\{{ formal_name }}"
                         Name="installed"
                         Type="integer"
                         Value="1"
@@ -143,7 +149,7 @@
                     Target="[INSTALLFOLDER]{{ cookiecutter.binary_path }}" />
                 <RegistryValue
                     Root="HKMU"
-                    Key="Software\{{ author }}\{{ formal_name }}"
+                    Key="Software\{{ primary_author_name|xml_escape }}\{{ formal_name }}"
                     Name="DesktopShortcut"
                     Type="integer"
                     Value="1"
