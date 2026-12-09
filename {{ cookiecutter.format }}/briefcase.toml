@@ -14,8 +14,8 @@ extras_path = "extras"
     "3.11": 'support_revision = "9"',
     "3.12": 'support_revision = "10"',
     "3.13": 'support_revision = "17"',
-    "3.14": 'support_revision = "10"',
-    "3.15": 'support_revision = "2"',
+    "3.14": 'support_revision = "11"',
+    "3.15": 'support_revision = "3"',
     "3.16": 'support_revision = "0a2"',
 }.get(cookiecutter.python_version|py_tag, "") }}
 {% if cookiecutter.host_arch == "AMD64" -%}
@@ -23,8 +23,8 @@ extras_path = "extras"
     "3.11": 'support_package_hash = "sha256:33b448f95fecb7c6f802157dbd5e6b40a2ad9bfc8b95ca634a06ba4073ad1ac0"',
     "3.12": 'support_package_hash = "sha256:156c7eea90d58cd7e91a23f28a0056616b13e9f4cf4901b7b99b837b7848c6da"',
     "3.13": 'support_package_hash = "sha256:0ba1ee4bfcbdc3a559d27e2e9ce76d04a7839947a23f46375872c755c0d463b8"',
-    "3.14": 'support_package_hash = "sha256:b553e7dac884469b40e0740bb527271c3378f700b427e0485835f1bb6424361c"',
-    "3.15": 'support_package_hash = "sha256:25d4648d45e5270180015e64ebee166106d3cc980c786a37f8e815e5f44984de"',
+    "3.14": 'support_package_hash = "sha256:516a66eb4ac3e0ae7d3ec16ae637f7857b4e7e50bfd7655a66a3c483cfbc8c47"',
+    "3.15": 'support_package_hash = "sha256:128d515db544b8ed8a94258562479612db6aff4655cf94248fdd7014685bc2d0"',
     "3.16": 'support_package_hash = "sha256:7cbb1d9f853c42e0f6d40e14645de13708caa592b1b220dde40d2dc93db22245"',
 }.get(cookiecutter.python_version|py_tag, "") }}
 {% else -%}
@@ -32,8 +32,8 @@ extras_path = "extras"
     "3.11": 'support_package_hash = "sha256:d1db9bced6c6b4268f5afe2365c818dd540d97b2501865502abea4bc527e933e"',
     "3.12": 'support_package_hash = "sha256:be74794984f650e6d2251fb9315d92295f7545cf23529169544457a4076102f6"',
     "3.13": 'support_package_hash = "sha256:ab7392ca44f98a50cc344b6a9038ad61323ddc3850690004f2cb7690e3f24b8d"',
-    "3.14": 'support_package_hash = "sha256:5faf08027ec9d0ae7c346465464aa66bbc2f3b54a37d696c54024825ea29d02d"',
-    "3.15": 'support_package_hash = "sha256:6b9589c9bbfe79b1500a0e35e2acf2df8f844c25380881cc64a925dfc113879a"',
+    "3.14": 'support_package_hash = "sha256:1ee103a939207ca6a08889709bdb9b671cad97e15b41a67100794fcdac8cf915"',
+    "3.15": 'support_package_hash = "sha256:84f0528d3be6faed0b7e6ee667e1d7cdea026cfa2e85aced2d8bedc7e003f156"',
     "3.16": 'support_package_hash = "sha256:8ef85aa5bf324510b1b043ca026c68034a3c57672e5dbe2d1845e2b25f1f31e3"',
 }.get(cookiecutter.python_version|py_tag, "") }}
 {% endif -%}
